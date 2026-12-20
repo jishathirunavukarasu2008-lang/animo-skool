@@ -1,0 +1,11 @@
+{
+  "name": "ANIMO SKOOL",
+  "description": "Interactive 2D animated learning adventure companion for children aged 3–12 featuring Math, Abacus, Coding, Logic, Stories, Songs, and Parent Analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
